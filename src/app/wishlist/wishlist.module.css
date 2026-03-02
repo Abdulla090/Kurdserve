@@ -1,0 +1,74 @@
+.wishlistPage {
+    min-height: 100vh;
+    background: #fafafa;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.wishlistContent {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.wishlistTitle {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 0.5rem;
+}
+
+.wishlistSubtitle {
+    color: #64748b;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.wishlistGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.wishlistEmpty {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: #94a3b8;
+}
+
+.wishlistEmptyIcon {
+    margin-bottom: 1rem;
+    opacity: 0.3;
+}
+
+.wishlistEmptyTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.wishlistEmptyDesc {
+    font-size: 0.9375rem;
+    margin-bottom: 2rem;
+}
+
+.browseBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 2rem;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    text-decoration: none;
+    transition: all 0.15s;
+}
+
+.browseBtn:hover {
+    background: #333;
+}
